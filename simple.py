@@ -1,0 +1,1 @@
+print("This is simepl code for guthub actions")
